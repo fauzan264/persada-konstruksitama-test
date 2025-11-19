@@ -284,6 +284,3 @@ This endpoint performs a **soft delete** by setting the `deletedAt` field instea
 - Request validation is handled by **Yup** through the `validateYup` middleware.
 - Response data is normalized to **snake_case** at the service layer.
 - Delete implementation uses **soft delete** (`deletedAt`), so data is preserved in the database.
-
-You can use this `README` as a guide when explaining the architecture and endpoints during the live coding session for PT. Persada Konstruksi.
-# persada-konstruksitama-test
